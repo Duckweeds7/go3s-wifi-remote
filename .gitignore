@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.exe
+*.spec
+settings.json
+go3s-retro-white.png
+go3s_test.jpg
+
+# Captured media & debug output
+go3s.log*
+go3s_downloads/
+.go3s-*.part
+.go3s-*.part.json
+preview.h264
+preview.hevc
+*.h264
+*.hevc
+
+# OS
+.DS_Store
+Thumbs.db

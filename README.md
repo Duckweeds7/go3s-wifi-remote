@@ -4,7 +4,7 @@
 
 **只在一台影石 Insta360 GO 3S 复古玩家限定版（单机、无拓展舱）和 Windows 10 22H2 上实测。** 非官方工具，其他机型、系统与固件未验证。
 
-**[下载 Windows x64 版](https://github.com/Duckweeds7/go3s-wifi-remote/releases/latest)** · [使用演示](docs/images/demo.gif) · [English](README.en.md) · [故障排查](docs/TROUBLESHOOTING.md)
+**[下载 Windows x64 版](https://github.com/Duckweeds7/go3s-wifi-remote/releases/latest)** · [使用演示](docs/images/demo.gif) · [制作过程](https://www.duckweeds7.com/posts/insta360-go3s-retro-wifi-download/) · [English](README.en.md) · [故障排查](docs/TROUBLESHOOTING.md)
 
 ![GO 3S 窗口版，左侧遥控拍摄，右侧按缩略图选择照片和视频](docs/images/gallery.png)
 
@@ -36,7 +36,7 @@ python go3s_gui.py
 - **挑片**　单击选中，双击放大，左右键切换。视频只显示首帧。先读本地同名文件，找不到时才分段读取相机素材。大图会重新从相机核对，预览仅在内存中缓存。程序不会上传照片或视频。
 - **跳过**　选中废片点击「跳过所选」，本次连接的批量下载会排除这些文件。切换到「已跳过」可以恢复。重新手动连接后需重新挑选。
 - **单项删除**　选中一项，点「删除原片…」或直接双击打开大图。成功从相机读取后，点「删除相机原片…」并确认。相机原片删除后无法撤销，电脑文件不会删除。「已存在」仅指电脑上有同名文件，不能证明备份完整。
-- **批量删除（实验）**　勾选多项，点「删除 N 项…」。核对窗口会重新从相机读取每一项的预览，视频仅显示首帧。核对文件名和画面后，点「永久删除 N 项」确认整批。程序每次只删除一项，重新读取列表确认该项消失后再处理下一项。点左侧「停止批量删除」可停止后续操作。已经发出的请求无法撤销，出现中断或结果不明时程序会停止，不会自动重试。只想排除下载时请用「跳过所选」。
+- **批量删除（实验）**　勾选多项，点「删除 N 项…」。[核对窗口](docs/images/batch-delete.png)会重新从相机读取每一项的预览，视频仅显示首帧。核对文件名和画面后，点「永久删除 N 项」确认整批。程序每次只删除一项，重新读取列表确认该项消失后再处理下一项。点左侧「停止批量删除」可停止后续操作。已经发出的请求无法撤销，出现中断或结果不明时程序会停止，不会自动重试。只想排除下载时请用「跳过所选」。
 
 ## 网络中断时
 
@@ -149,4 +149,4 @@ stream:
 
 ## License
 
-[MIT](LICENSE)
+项目源码使用 [MIT](LICENSE)。Windows 版使用 FFmpeg（LGPL 2.1 或更新版本）等第三方库，详见[构建说明](docs/BUILD.md)及发布附件。

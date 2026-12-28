@@ -86,4 +86,4 @@ Independent implementation informed by community research (no code copied from t
 
 ## License
 
-[MIT](LICENSE)
+The project source is [MIT-licensed](LICENSE). The Windows binary dynamically links FFmpeg under LGPL 2.1 or later. See the [build instructions](docs/BUILD.md) and the source and license files attached to the release.
